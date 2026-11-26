@@ -106,8 +106,7 @@
           >Journey</a
         >
         <a
-          href="#projects-section"
-          onclick="scrollToSection(event, 'projects-section')"
+          href="projects.html"
           class="nav-link hover:text-white transition-colors pb-1"
           >Projects</a
         >
@@ -230,8 +229,7 @@
       >
       <a href="journey.html" class="block py-2.5">Journey</a>
       <a
-        href="#projects-section"
-        onclick="scrollToSection(event, 'projects-section')"
+        href="projects.html"
         class="block py-2.5"
         >Projects</a
       >
@@ -314,8 +312,8 @@
             </p>
             <div class="flex flex-wrap gap-5 mt-4 text-2xl text-gray-400">
               <img
-                src="images/icons8-javascript-48.png"
-                alt=""
+                src="images/typescript.png"
+                alt="TypeScript"
                 class="w-9 h-9 object-contain"
               />
               <img
@@ -474,12 +472,77 @@
       >
         <!-- Grid sa tačno 3 kolone na desktopu -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 reveal-stagger">
+          <div
+            data-project="project-7"
+            role="group"
+            tabindex="0"
+            class="project-card order-1 md:col-span-2 text-left w-full group relative bg-gradient-to-br from-indigo-950/70 via-slate-900/60 to-slate-900/30 border border-indigo-400/40 rounded-xl overflow-hidden hover:border-indigo-300/70 hover:shadow-lg hover:shadow-indigo-950/30 transition-all flex flex-col cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-400/50"
+          >
+            <div class="p-6 md:p-8 space-y-6">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <span
+                  class="inline-flex items-center gap-2 rounded-full border border-indigo-300/30 bg-indigo-400/10 px-3 py-1 text-[10px] font-mono uppercase tracking-widest text-indigo-200"
+                >
+                  <span class="h-2 w-2 rounded-full bg-indigo-300"></span>
+                  Featured Project
+                </span>
+                <span
+                  class="font-mono text-[10px] tracking-wide text-gray-400"
+                >
+                  TYPESCRIPT / NODE.JS / EXPRESS.JS / DOCKER / POSTGRESQL
+                </span>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
+                <div>
+                  <h3 class="text-xl md:text-2xl font-bold text-white">
+                    LLM Usage Metering &amp; Billing Engine
+                  </h3>
+                  <p class="mt-3 text-sm leading-relaxed text-gray-300">
+                    A production-oriented, multi-tenant SaaS Usage Metering,
+                    Quota Enforcement, and Subscription Billing Engine.
+                    Designed around financial correctness: guaranteed
+                    no-double-counting under network retries, exact boundary
+                    quota enforcement, integer micro-cent money math, semantic
+                    prompt caching, and HMAC-SHA256 verified Stripe webhooks.
+                  </p>
+                </div>
+                <div
+                  class="rounded-xl border border-indigo-300/20 bg-slate-950/40 p-4"
+                >
+                  <p
+                    class="text-[10px] font-mono uppercase tracking-widest text-indigo-200"
+                  >
+                    Built for financial correctness
+                  </p>
+                  <div class="mt-3 flex flex-wrap gap-2">
+                    <span
+                      class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                      >No double-counting</span
+                    >
+                    <span
+                      class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                      >Exact quota boundaries</span
+                    >
+                    <span
+                      class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                      >Micro-cent billing</span
+                    >
+                    <span
+                      class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                      >Verified Stripe webhooks</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <!-- KARTICA 1 -->
           <div
             data-project="project-3"
             role="group"
             tabindex="0"
-            class="project-card text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+            class="project-card order-3 text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
             data-tags="node zod"
           >
             <!-- Gornji dio -->
@@ -560,7 +623,7 @@
             data-project="project-2"
             role="group"
             tabindex="0"
-            class="project-card text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+            class="project-card order-4 text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
             data-tags="node zod"
           >
             <!-- Gornji dio -->
@@ -634,7 +697,7 @@
             data-project="project-1"
             role="group"
             tabindex="0"
-            class="project-card text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+            class="project-card hidden text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
             data-tags="node zod"
           >
             <!-- Gornji dio -->
@@ -716,7 +779,7 @@
             data-project="project-4"
             role="group"
             tabindex="0"
-            class="project-card text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+            class="project-card order-2 text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
             data-tags="node express openrouter"
           >
             <div class="p-6 w-full">
@@ -789,7 +852,7 @@
             data-project="project-5"
             role="group"
             tabindex="0"
-            class="project-card text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+            class="project-card hidden text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
             data-tags="node express openrouter inngest"
           >
             <div class="p-6 w-full">
@@ -862,7 +925,7 @@
             data-project="project-6"
             role="group"
             tabindex="0"
-            class="project-card text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+            class="project-card hidden text-left w-full group bg-slate-900/20 border border-slate-900 rounded-xl overflow-hidden hover:border-slate-800 hover:bg-slate-900/30 transition-all flex flex-col justify-between cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
             data-tags="node express sqlite"
           >
             <div class="p-6 w-full">
@@ -1162,16 +1225,16 @@
               Core Backend & Runtimes
             </h4>
             <div class="flex flex-wrap gap-3">
-              <!-- JS Badge -->
+              <!-- TypeScript Badge -->
               <div
                 class="flex items-center gap-2.5 px-4 py-2.5 bg-cardBg/40 border border-slate-800/80 hover:border-slate-700/80 rounded-lg text-xs text-gray-200 transition-all font-mono hover:bg-slate-900/50 cursor-default"
               >
                 <img
-                  src="images/icons8-javascript-48.png"
-                  alt="JavaScript"
+                  src="images/typescript.png"
+                  alt="TypeScript"
                   class="w-4 h-4 object-contain"
                 />
-                <span>JavaScript</span>
+                <span>TypeScript</span>
               </div>
               <!-- Node.js Badge -->
               <div
@@ -1195,16 +1258,27 @@
                 />
                 <span>Express.js</span>
               </div>
-              <!-- Zod -->
+              <!-- C# -->
               <div
                 class="flex items-center gap-2.5 px-4 py-2.5 bg-cardBg/40 border border-slate-800/80 hover:border-slate-700/80 rounded-lg text-xs text-gray-200 transition-all font-mono hover:bg-slate-900/50 cursor-default"
               >
                 <img
-                  src="images/zod.png"
-                  alt="Zod"
+                  src="images/c-sharp.png"
+                  alt="C#"
                   class="w-4 h-4 object-contain"
                 />
-                <span>Zod</span>
+                <span>C#</span>
+              </div>
+              <!-- ASP.NET Core -->
+              <div
+                class="flex items-center gap-2.5 px-4 py-2.5 bg-cardBg/40 border border-slate-800/80 hover:border-slate-700/80 rounded-lg text-xs text-gray-200 transition-all font-mono hover:bg-slate-900/50 cursor-default"
+              >
+                <img
+                  src="images/asp-net-core.png"
+                  alt="ASP.NET Core"
+                  class="w-4 h-4 object-contain"
+                />
+                <span>ASP.NET Core</span>
               </div>
             </div>
           </div>
@@ -1472,6 +1546,21 @@
       id="contact"
       class="w-full max-w-6xl mx-auto px-6 py-20 border-t border-slate-900 grid grid-cols-1 md:grid-cols-12 gap-12 items-start"
     >
+      <div
+        class="md:col-span-12 grid grid-cols-1 sm:grid-cols-2 gap-4 justify-items-center"
+      >
+        <div
+          class="w-full max-w-[312px] h-[80px] flex items-center justify-center rounded-[20px] border border-dashed border-slate-700 bg-[#051F21]/40 px-4 text-center font-mono text-xs text-gray-400"
+        >
+          Backend AI badge goes here
+        </div>
+        <div
+          class="w-full max-w-[312px] h-[80px] flex items-center justify-center rounded-[20px] border border-dashed border-slate-700 bg-[#051F21]/40 px-4 text-center font-mono text-xs text-gray-400"
+        >
+          General AI Fluency badge goes here
+        </div>
+      </div>
+
       <!-- Lijevo: Kontakt CTA (Sada zauzima 6 kolona radi boljeg balansa) -->
       <div class="md:col-span-6 space-y-4 reveal">
         <span class="text-xs font-mono text-accentPurp uppercase tracking-wider"

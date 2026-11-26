@@ -279,7 +279,7 @@
           <div>
             <p
               class="stat-number text-3xl md:text-4xl font-bold text-white"
-              data-count="6"
+              data-count="7"
             >
               0
             </p>
@@ -410,6 +410,71 @@
         id="projects-grid"
         class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal-stagger relative"
       >
+        <div
+          data-project="project-7"
+          role="group"
+          tabindex="0"
+          class="project-card order-first md:col-span-2 text-left w-full group relative bg-gradient-to-br from-indigo-950/70 via-slate-900/60 to-slate-900/30 border border-indigo-400/40 rounded-xl overflow-hidden hover:border-indigo-300/70 hover:shadow-lg hover:shadow-indigo-950/30 transition-all flex flex-col cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-400/50"
+          data-tags="node postgresql docker express"
+        >
+          <div class="p-6 md:p-8 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <span
+                class="inline-flex items-center gap-2 rounded-full border border-indigo-300/30 bg-indigo-400/10 px-3 py-1 text-[10px] font-mono uppercase tracking-widest text-indigo-200"
+              >
+                <span class="h-2 w-2 rounded-full bg-indigo-300"></span>
+                Istaknuti projekat
+              </span>
+              <span class="font-mono text-[10px] tracking-wide text-gray-400">
+                TYPESCRIPT / NODE.JS / EXPRESS.JS / DOCKER / POSTGRESQL
+              </span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
+              <div>
+                <h3 class="text-xl md:text-2xl font-bold text-white">
+                  LLM Usage Metering &amp; Billing Engine
+                </h3>
+                <p class="mt-3 text-sm leading-relaxed text-gray-300">
+                  Produkcijski orijentisan, multi-tenant SaaS sistem za
+                  mjerenje upotrebe, provođenje kvota i naplatu pretplata.
+                  Dizajniran za finansijsku tačnost: sprečava dvostruko
+                  brojanje pri mrežnim ponovnim pokušajima, precizno provodi
+                  granice kvota, koristi cjelobrojnu aritmetiku u mikrocentima,
+                  semantičko keširanje promptova i Stripe web-hookove
+                  verifikovane pomoću HMAC-SHA256.
+                </p>
+              </div>
+              <div
+                class="rounded-xl border border-indigo-300/20 bg-slate-950/40 p-4"
+              >
+                <p
+                  class="text-[10px] font-mono uppercase tracking-widest text-indigo-200"
+                >
+                  Finansijska tačnost u fokusu
+                </p>
+                <div class="mt-3 flex flex-wrap gap-2">
+                  <span
+                    class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                    >Bez dvostrukog brojanja</span
+                  >
+                  <span
+                    class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                    >Precizne granice kvota</span
+                  >
+                  <span
+                    class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                    >Mikrocentna naplata</span
+                  >
+                  <span
+                    class="rounded-md border border-slate-700/80 bg-slate-900/70 px-2.5 py-1.5 text-[10px] font-mono text-gray-300"
+                    >Verifikovani Stripe web-hookovi</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- PROJEKAT 3 (Usklađen ID i dodat data-tags za filter) -->
         <div
           data-project="project-3"

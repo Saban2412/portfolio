@@ -3,6 +3,14 @@ window.PORTFOLIO = {
   cv: "downloads/Emir_Sabanovic_Resume.pdf",
   projects: {
     en: {
+      "project-7": {
+        title: "LLM Usage Metering & Billing Engine",
+        tech: "TYPESCRIPT / NODE.JS / EXPRESS.JS / DOCKER / POSTGRESQL",
+        desc: "A production-oriented, multi-tenant SaaS Usage Metering, Quota Enforcement, and Subscription Billing Engine. Designed around financial correctness: guaranteed no-double-counting under network retries, exact boundary quota enforcement, integer micro-cent money math, semantic prompt caching, and HMAC-SHA256 verified Stripe webhooks.",
+        dev: "Combines multi-tenant usage metering, quota enforcement, and subscription billing. Uses integer micro-cent arithmetic and retry-safe metering for financial correctness, with semantic prompt caching and HMAC-SHA256 verified Stripe webhooks.",
+        images: [],
+        repo: "https://github.com/Saban2412/flyrank-capstone-llm-usage-metering",
+      },
       "project-1": {
         title: "CRUD API",
         tech: "NODE.JS / POSTGRESQL / DOCKER",
@@ -53,6 +61,14 @@ window.PORTFOLIO = {
       },
     },
     bs: {
+      "project-7": {
+        title: "LLM Usage Metering & Billing Engine",
+        tech: "TYPESCRIPT / NODE.JS / EXPRESS.JS / DOCKER / POSTGRESQL",
+        desc: "Produkcijski orijentisan, multi-tenant SaaS sistem za mjerenje upotrebe, provođenje kvota i naplatu pretplata. Dizajniran za finansijsku tačnost: sprečava dvostruko brojanje pri mrežnim ponovnim pokušajima, precizno provodi granice kvota, koristi cjelobrojnu aritmetiku u mikrocentima, semantičko keširanje promptova i Stripe web-hookove verifikovane pomoću HMAC-SHA256.",
+        dev: "Objedinjuje mjerenje upotrebe za više zakupaca, provođenje kvota i naplatu pretplata. Koristi cjelobrojnu aritmetiku u mikrocentima i mjerenje otporno na ponovne pokušaje, uz semantičko keširanje promptova i HMAC-SHA256 verifikaciju Stripe web-hookova.",
+        images: [],
+        repo: "https://github.com/Saban2412/flyrank-capstone-llm-usage-metering",
+      },
       "project-1": {
         title: "CRUD API",
         tech: "NODE.JS / POSTGRESQL / DOCKER",
