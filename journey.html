@@ -1,5 +1,10 @@
+---
+locale: en
+active: journey
+permalink: /journey.html
+---
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="{{ locale }}" class="scroll-smooth">
   <head>
     <link rel="icon" href="images/signature_miniature.png" />
     <meta charset="UTF-8" />
@@ -37,182 +42,23 @@
       href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap"
       rel="stylesheet"
     />
-    <script src="https://cdn.tailwindcss.com"></script>
     <script>
       (function () {
         const theme = localStorage.getItem("portfolio-theme");
         if (theme === "light") document.documentElement.dataset.theme = "light";
       })();
     </script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              darkBg: "#060813",
-              cardBg: "#0b1120",
-              accentPurp: "#6366f1",
-              accentBlue: "#2563eb",
-            },
-            fontFamily: {
-              sans: ["Inter", "sans-serif"],
-              mono: ["Fira Code", "monospace"],
-            },
-          },
-        },
-      };
-    </script>
     <link
       href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Inter:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="css/tailwind.generated.css" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body
     class="bg-darkBg text-white font-sans antialiased selection:bg-accentPurp/30"
   >
-    <header
-      id="site-header"
-      class="w-full max-w-6xl mx-auto px-6 h-20 flex items-center justify-between sticky top-0 bg-darkBg/80 backdrop-blur-md z-50 transition-shadow duration-300"
-    >
-      <a
-        href="index.html"
-        class="flex items-center gap-2 text-2xl tracking-tight"
-        ><span
-          style="font-family: &quot;Alex Brush&quot;, cursive"
-          class="font-medium text-gray-200"
-          >Šabanović</span
-        ></a
-      >
-      <nav class="hidden md:flex items-center gap-8 text-sm text-gray-400">
-        <a
-          href="index.html#home"
-          class="nav-link hover:text-white transition-colors pb-1"
-          >Home</a
-        ><a
-          href="index.html#about"
-          class="nav-link hover:text-white transition-colors pb-1"
-          >About</a
-        ><a
-          href="journey.html"
-          class="nav-link text-white border-b-2 border-accentPurp pb-1"
-          >Journey</a
-        ><a
-          href="projects.html"
-          class="nav-link hover:text-white transition-colors pb-1"
-          >Projects</a
-        ><a
-          href="index.html#contact"
-          class="nav-link hover:text-white transition-colors pb-1"
-          >Contact</a
-        ><a
-          href="downloads/Emir_Sabanovic_Resume.pdf"
-          download
-          class="btn-shine cv-pulse bg-red-600 hover:bg-red-500 text-white px-4 py-2 rounded-md text-xs font-semibold flex items-center gap-1.5 transition-all"
-          >Download CV <span>↓</span></a
-        >
-      </nav>
-      <div class="flex items-center gap-6">
-        <button
-          type="button"
-          id="theme-toggle"
-          class="theme-toggle"
-          onclick="toggleTheme()"
-          aria-label="Switch to light mode"
-          title="Switch to light mode"
-        >
-          <svg
-            class="theme-icon theme-icon-sun"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <circle cx="12" cy="12" r="4" />
-            <path
-              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
-            />
-          </svg>
-          <svg
-            class="theme-icon theme-icon-moon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            aria-hidden="true"
-          >
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
-          </svg>
-        </button>
-        <div class="flex items-center gap-2.5">
-          <a href="journey.html" class="hover:opacity-80 transition-opacity"
-            ><img
-              src="images/icons8-uk-48.png"
-              alt="English"
-              class="w-5 h-auto object-contain" /></a
-          ><a href="journey_b.html" class="hover:opacity-80 transition-opacity"
-            ><img
-              src="images/icons8-bosnia-and-herzegovina-48.png"
-              alt="Bosanski"
-              class="w-5 h-auto object-contain"
-          /></a>
-        </div>
-        <a
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=emir.sabanovic.23@size.ba"
-          target="_blank"
-          rel="noreferrer"
-          class="btn-shine hidden md:flex bg-accentPurp hover:bg-indigo-600 px-5 py-2.5 text-xs font-semibold rounded-md transition-all items-center gap-1"
-          >Hire Me <span>↗</span></a
-        ><button
-          type="button"
-          id="menu-toggle"
-          class="md:hidden p-2 text-gray-300 hover:text-white"
-          aria-expanded="false"
-          aria-controls="mobile-menu"
-          onclick="toggleMobileMenu()"
-        >
-          <span class="sr-only">Menu</span>
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M4 6h16M4 12h16M4 18h16"
-            />
-          </svg>
-        </button>
-      </div>
-    </header>
-    <nav
-      id="mobile-menu"
-      class="hidden md:hidden border-b border-slate-800 bg-darkBg/95 px-6 py-3 text-sm text-gray-300 sticky top-20 z-40"
-    >
-      <a href="index.html#home" class="block py-2.5">Home</a
-      ><a href="index.html#about" class="block py-2.5">About</a
-      ><a href="journey.html" class="block py-2.5 text-white">Journey</a
-      ><a href="projects.html" class="block py-2.5">Projects</a
-      ><a href="index.html#contact" class="block py-2.5">Contact</a
-      ><a
-        href="downloads/Emir_Sabanovic_Resume.pdf"
-        download
-        class="block py-2.5 text-red-400"
-        >Download CV</a
-      >
-      <a
-        href="https://mail.google.com/mail/?view=cm&fs=1&to=emir.sabanovic.23@size.ba"
-        target="_blank"
-        rel="noreferrer"
-        class="btn-shine block mt-1 px-3 py-2.5 text-accentPurp font-semibold border border-accentPurp/40 rounded-md bg-accentPurp/10"
-        >Hire Me <span>↗</span></a
-      >
-    </nav>
+    {% include "site-header.njk" %}
     <main>
       <section class="relative w-full overflow-hidden">
         <div class="aurora w-72 h-72 bg-accentPurp -top-10 left-[2%]"></div>
@@ -456,20 +302,7 @@
         </div>
       </section>
     </main>
-    <footer
-      class="w-full max-w-6xl mx-auto px-6 py-10 border-t border-slate-900"
-    >
-      <div
-        class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-mono"
-      >
-        <p>&copy; 2026 Emir Šabanović. Built line by line.</p>
-        <a
-          href="index.html#contact"
-          class="hover:text-accentPurp transition-colors"
-          >Got a project in mind? Let's talk ↗</a
-        >
-      </div>
-    </footer>
+    {% include "site-footer.njk" %}
     <aside
       id="portfolio-build-notice"
       class="portfolio-build-notice"

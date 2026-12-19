@@ -1,0 +1,58 @@
+{
+  "en": {
+    "pages": {
+      "home": "index.html",
+      "journey": "journey.html",
+      "projects": "projects.html"
+    },
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "journey": "Journey",
+      "projects": "Projects",
+      "contact": "Contact",
+      "cv": "Download CV",
+      "hire": "Hire Me",
+      "themeLight": "Switch to light mode",
+      "themeDark": "Switch to dark mode",
+      "menu": "Menu"
+    },
+    "footer": "Got a project in mind? Let's talk ↗",
+    "close": "Close",
+    "description": "Description",
+    "development": "Development",
+    "repository": "VIEW REPOSITORY",
+    "details": "Details",
+    "issued": "Issued",
+    "issuer": "Issuer",
+    "viewCertificate": "VIEW CERTIFICATE"
+  },
+  "bs": {
+    "pages": {
+      "home": "bosnian.html",
+      "journey": "journey_b.html",
+      "projects": "projects_b.html"
+    },
+    "nav": {
+      "home": "Početna",
+      "about": "O meni",
+      "journey": "Razvoj",
+      "projects": "Projekti",
+      "contact": "Kontakt",
+      "cv": "Preuzmi CV",
+      "hire": "Zaposli me",
+      "themeLight": "Prebaci na svijetli način",
+      "themeDark": "Prebaci na tamni način",
+      "menu": "Meni"
+    },
+    "footer": "Imate projekat na umu? Javite se ↗",
+    "close": "Zatvori",
+    "description": "Opis",
+    "development": "Razvoj",
+    "repository": "OTVORI REPOZITORIJ",
+    "details": "Detalji",
+    "issued": "Datum",
+    "issuer": "Izdavač",
+    "viewCertificate": "POGLEDAJ CERTIFIKAT"
+  }
+}

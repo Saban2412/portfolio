@@ -54,6 +54,7 @@ html[data-theme="light"] .text-white {
 html[data-theme="light"] .bg-accentPurp.text-white,
 html[data-theme="light"] .bg-red-600.text-white,
 html[data-theme="light"] .bg-emerald-600.text-white,
+html[data-theme="light"] .bg-indigo-600.text-white,
 html[data-theme="light"] [class~="bg-slate-800/80"].text-white {
   color: #ffffff !important;
 }

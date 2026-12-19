@@ -1,0 +1,29 @@
+{% set copy = site[locale] %}
+<div
+  id="profile-photo-modal"
+  class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm"
+  aria-hidden="true"
+>
+  <button
+    type="button"
+    onclick="toggleProfilePhoto(false)"
+    class="absolute inset-0 cursor-default"
+    aria-label="{{ copy.close }}"
+  ></button>
+  <div class="relative z-10 w-full max-w-md">
+    <button
+      type="button"
+      onclick="toggleProfilePhoto(false)"
+      class="absolute -top-10 right-0 text-2xl text-gray-400 hover:text-white"
+      aria-label="{{ copy.close }}"
+    >
+      ×
+    </button>
+    <img
+      src="images/optimized/portrait.webp"
+      alt="Emir Šabanović"
+      loading="lazy"
+      class="w-full max-h-[80vh] object-contain rounded-xl"
+    />
+  </div>
+</div>

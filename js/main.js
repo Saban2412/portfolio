@@ -411,7 +411,22 @@
 
     window.switchModalTab("desc");
     setOpen($("project-modal"), true);
-    loadProjectReadme(item.repo, requestId);
+    if (item.readmeLanguage && item.readmeLanguage !== lang) {
+      const readme = $("modal-readme");
+      if (readme && item.desc) {
+        readme.textContent = item.desc;
+        setReadmeState("content", "");
+      } else {
+        setReadmeState(
+          "error",
+          lang === "bs"
+            ? "Opis projekta nije dostupan."
+            : "Project description is not available.",
+        );
+      }
+    } else {
+      loadProjectReadme(item.repo, requestId);
+    }
   };
 
   window.closeModal = function () {

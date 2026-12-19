@@ -1,0 +1,76 @@
+{% set copy = site[locale] %}
+<div
+  id="cert-modal"
+  class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm opacity-0 transition-opacity duration-300"
+>
+  <div
+    class="modal-panel bg-[#0b1120]/95 border border-slate-800/90 w-full max-w-5xl h-[85vh] max-h-[650px] rounded-2xl shadow-2xl flex flex-col md:flex-row overflow-hidden relative"
+  >
+    <button
+      type="button"
+      onclick="closeCertModal()"
+      aria-label="{{ copy.close }}"
+      class="absolute top-4 right-4 z-10 opacity-70 hover:opacity-100 transition-all hover:rotate-90 duration-300"
+    >
+      <img src="images/izlaz.png" alt="" class="w-6 h-6" />
+    </button>
+    <div
+      class="w-full md:w-1/2 p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-slate-800/60"
+    >
+      <div>
+        <span
+          id="cert-modal-category"
+          class="text-[10px] font-mono text-emerald-400 tracking-wider uppercase"
+          >CATEGORY</span
+        >
+        <h3 id="cert-modal-title" class="text-xl font-bold mt-1 mb-6 text-white">
+          Certificate Title
+        </h3>
+        <div class="flex gap-6 border-b border-slate-800/60 font-mono text-xs mb-4">
+          <span class="pb-2 font-medium border-b-2 border-emerald-500 text-white -mb-[1px]">
+            {{ copy.details }}
+          </span>
+        </div>
+        <div
+          class="overflow-y-auto pr-2 max-h-[320px] text-xs text-gray-400 leading-relaxed space-y-4 font-sans scrollbar-thin"
+        >
+          <div class="flex items-center gap-2">
+            <span class="text-gray-500 uppercase tracking-wide w-20 shrink-0"
+              >{{ copy.issued }}</span
+            >
+            <span id="cert-modal-date" class="text-gray-300">—</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-gray-500 uppercase tracking-wide w-20 shrink-0"
+              >{{ copy.issuer }}</span
+            >
+            <span id="cert-modal-issuer" class="text-gray-300">—</span>
+          </div>
+          <p id="cert-modal-desc" class="pt-2"></p>
+        </div>
+      </div>
+    </div>
+    <div
+      class="w-full md:w-1/2 p-8 flex flex-col justify-between bg-slate-950/20"
+    >
+      <div
+        class="relative w-full aspect-[16/10] bg-slate-950/60 border border-slate-900 rounded-xl overflow-hidden flex items-center justify-center p-6"
+      >
+        <img
+          id="cert-modal-img"
+          alt="Certificate"
+          class="hidden max-w-full max-h-full object-contain transition-all duration-300"
+        />
+      </div>
+      <a
+        id="cert-modal-link"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hidden btn-shine w-full text-center py-3 rounded-lg font-mono text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-500 border border-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.2)] hover:shadow-[0_0_25px_rgba(16,185,129,0.4)] transition-all duration-300 mt-6 md:mt-0"
+      >
+        {{ copy.viewCertificate }} <span class="text-[10px]">↗</span>
+      </a>
+    </div>
+  </div>
+</div>
